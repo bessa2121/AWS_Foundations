@@ -1,0 +1,70 @@
+<mxfile host="Electron">
+  <diagram name="Página-1" id="FDye9yphhvHL-QnyJ9O3">
+    <mxGraphModel dx="1414" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-20" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.patternFillRect;fillStyle=hor;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;" value="" vertex="1">
+          <mxGeometry height="450" width="820" x="20" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-7" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" value="AWS" vertex="1">
+          <mxGeometry height="100" width="120" x="100" y="190.5" as="geometry" />
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-1" parent="1" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.volume;fillColor=#E05243;gradientColor=none;" value="D - EBS&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="52.5" x="318.75" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-2" parent="1" style="verticalLabelPosition=bottom;aspect=fixed;html=1;shape=mxgraph.salesforce.web;fillColor=none;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="47.400000000000006" width="60" x="70" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-4" edge="1" parent="1" source="hvos-IOxmyFqp_LGcxV5-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="707.4000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="330" y="677.4" as="geometry" />
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-10" parent="1" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;strokeWidth=1;align=center;outlineConnect=0;dashed=0;outlineConnect=0;shape=mxgraph.aws3d.application_server;fillColor=#ECECEC;strokeColor=#5E5E5E;aspect=fixed;strokeColor2=#292929;" value="EC2" vertex="1">
+          <mxGeometry height="124" width="123" x="480" y="335.5" as="geometry" />
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-11" edge="1" parent="1" source="hvos-IOxmyFqp_LGcxV5-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;flowAnimation=1;" target="hvos-IOxmyFqp_LGcxV5-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-12" parent="1" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.volume;fillColor=#E05243;gradientColor=none;" value="E - EBS" vertex="1">
+          <mxGeometry height="75" width="52.5" x="720" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-13" edge="1" parent="1" source="hvos-IOxmyFqp_LGcxV5-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;flowAnimation=1;" target="hvos-IOxmyFqp_LGcxV5-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-14" edge="1" parent="1" source="hvos-IOxmyFqp_LGcxV5-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;flowAnimation=1;" target="hvos-IOxmyFqp_LGcxV5-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="80" y="398" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-15" connectable="0" parent="hvos-IOxmyFqp_LGcxV5-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Envia Arquivo" vertex="1">
+          <mxGeometry relative="1" x="-0.0472" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-16" parent="1" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.rds;fillColor=#2E73B8;gradientColor=none;" value="" vertex="1">
+          <mxGeometry height="81" width="72" x="630" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-17" edge="1" parent="1" source="hvos-IOxmyFqp_LGcxV5-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;flowAnimation=1;" target="hvos-IOxmyFqp_LGcxV5-16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="542" y="241" />
+              <mxPoint x="610" y="241" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hvos-IOxmyFqp_LGcxV5-18" connectable="0" parent="hvos-IOxmyFqp_LGcxV5-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="RDS" vertex="1">
+          <mxGeometry relative="1" x="-0.2405" y="-1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
